@@ -167,3 +167,8 @@ python scripts/05_page_web.py
 ```
 
 La page web recalcule les indicateurs dans le navigateur avec les mêmes définitions et les mêmes seuils que le classeur. Ses résultats ont été comparés aux formules Excel sur les quatre combinaisons de filtres : écart nul.
+
+## Auteur
+
+**SAKPANI Nanliebe**  
+LinkedIn : [www.linkedin.com/in/nanliebesakpani](https://www.linkedin.com/in/nanliebesakpani)
