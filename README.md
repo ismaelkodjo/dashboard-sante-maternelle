@@ -1,6 +1,6 @@
 # Tableau de bord de la santé maternelle et néonatale (Excel)
 
-**[Voir le tableau de bord](output/capture_dashboard.png)** | **[Télécharger le classeur Excel](https://github.com/ismaelkodjo/dashboard-sante-maternelle/raw/main/dashboard_maternite.xlsx)**
+**[Ouvrir le tableau de bord interactif](https://ismaelkodjo.github.io/dashboard-sante-maternelle/)** | **[Voir la capture Excel](output/capture_dashboard.png)** | **[Télécharger le classeur Excel](https://github.com/ismaelkodjo/dashboard-sante-maternelle/raw/main/dashboard_maternite.xlsx)**
 
 Projet portfolio : d'un export KoboToolbox brut à un tableau de bord Excel interactif qui suit 11 indicateurs de santé maternelle et néonatale, filtrables par district, année et tranche d'âge.
 
@@ -26,7 +26,8 @@ excel/
 │   ├── 02_dashboard.py                    construction du classeur (openpyxl)
 │   ├── lo_recalc.py                       recalcul LibreOffice et recherche d'erreurs
 │   ├── 03_verification.py                 comparaison Excel / pandas
-│   └── 04_constats.py                     chiffres cités dans ce README
+│   ├── 04_constats.py                     chiffres cités dans ce README
+│   └── 05_page_web.py                     version web interactive (docs/index.html)
 ├── output/
 │   ├── maternite_propre.csv               données nettoyées
 │   ├── journal_corrections.csv            une ligne par correction
@@ -34,6 +35,7 @@ excel/
 │   ├── verification.md                    44 contrôles Excel vs pandas
 │   ├── constats.md                        tableaux des constats
 │   └── capture_dashboard.png
+├── docs/index.html                        tableau de bord web (GitHub Pages)
 ├── dashboard_maternite.xlsx               le livrable
 ├── GUIDE.md                               ajouter un TCD et des segments
 └── README.md
@@ -159,3 +161,9 @@ python scripts/03_verification.py
 ```powershell
 python scripts/04_constats.py
 ```
+
+```powershell
+python scripts/05_page_web.py
+```
+
+La page web recalcule les indicateurs dans le navigateur avec les mêmes définitions et les mêmes seuils que le classeur. Ses résultats ont été comparés aux formules Excel sur les quatre combinaisons de filtres : écart nul.
