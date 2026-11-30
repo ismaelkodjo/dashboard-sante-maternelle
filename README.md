@@ -1,5 +1,7 @@
 # Tableau de bord de la santé maternelle et néonatale (Excel)
 
+**[Voir le tableau de bord](output/capture_dashboard.png)** | **[Télécharger le classeur Excel](https://github.com/ismaelkodjo/dashboard-sante-maternelle/raw/main/dashboard_maternite.xlsx)**
+
 Projet portfolio : d'un export KoboToolbox brut à un tableau de bord Excel interactif qui suit 11 indicateurs de santé maternelle et néonatale, filtrables par district, année et tranche d'âge.
 
 > Les données sont **100 % fictives**. Districts, structures et personnes sont inventés. Aucun chiffre ne décrit une population réelle.
