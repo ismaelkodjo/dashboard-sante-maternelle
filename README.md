@@ -1,6 +1,6 @@
 # Tableau de bord de la santé maternelle et néonatale (Excel)
 
-**[Ouvrir le tableau de bord interactif](https://ismaelkodjo.github.io/dashboard-sante-maternelle/)** | **[Voir la capture Excel](output/capture_dashboard.png)** | **[Télécharger le classeur Excel](https://github.com/ismaelkodjo/dashboard-sante-maternelle/raw/main/dashboard_maternite.xlsx)**
+**[Ouvrir le tableau de bord interactif](https://ismaelkodjo.github.io/dashboard-sante-maternelle/)** | **[Télécharger le classeur Excel](https://github.com/ismaelkodjo/dashboard-sante-maternelle/raw/main/dashboard_maternite.xlsx)**
 
 Projet portfolio : d'un export KoboToolbox brut à un tableau de bord Excel interactif qui suit 11 indicateurs de santé maternelle et néonatale, filtrables par district, année et tranche d'âge.
 
